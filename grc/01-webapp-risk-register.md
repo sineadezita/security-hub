@@ -1,6 +1,6 @@
 # Web Application Security & ISO/IEC 27001 Risk Register
 
-**System Assessed:** Subscription Web Platform (`atelier-zero-one`; Django 6.0, PostgreSQL, Stripe)  
+**System Assessed:** Subscription Web Platform ([atelier-zero-one](https://github.com) - Django 6.0, PostgreSQL, Stripe)
 **Assessment Framework:** ISO/IEC 27001:2022 Annex A, OWASP Top 10 & GDPR  
 **Scoring Methodology:** Likelihood (1–5) × Impact (1–5) = Inherent / Residual Risk Score (Low: 1-5 | Medium: 6–12 | High: 15–25)
 
